@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor principal */
+.chat-container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+}
+
+/* Zona de mensajes */
+.chat-box {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+/* Mensaje base */
+.message {
+    display: flex;
+    align-items: flex-start;
+    margin: 10px 0;
+}
+
+/* Iconos */
+.icon {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+/* Usuario */
+.user {
+    justify-content: flex-end;
+}
+
+.user .bubble {
+    background: #4CAF50;
+    color: white;
+    margin-left: auto;
+}
+
+.user .icon::before {
+    content: "🧑";
+}
+
+/* Bot */
+.bot .bubble {
+    background: #e4e6eb;
+    color: black;
+}
+
+.bot .icon::before {
+    content: "🤖";
+}
+
+/* Burbujas */
+.bubble {
+    padding: 10px 15px;
+    border-radius: 15px;
+    max-width: 70%;
+}
+
+/* Input */
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
